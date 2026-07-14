@@ -1,0 +1,3 @@
+Contact ID,First Name,Last Name,Email Address,Phone Number,Company,Job Title,Stage,Owner Email,Created At,Country,Legacy Note
+SYN-VALID-001,Ada,Synthetic,ada@example.com,+12025550100,Example Labs,Operator,new,owner@example.org,2026-01-02T03:04:05Z,us,alpha
+SYN-VALID-002,Ivo,Fixture,ivo@example.net,+12025550101,Example Works,Analyst,customer,owner@example.org,2026-01-03T04:05:06.12+02:00,SK,beta

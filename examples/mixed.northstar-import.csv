@@ -1,0 +1,2 @@
+external_id,first_name,last_name,email,phone,company_name,job_title,lifecycle_stage,owner_email,created_at,country_code
+SYN-MIX-001,Mira,Synthetic,mira@example.com,+12025550102,Example Labs,Operator,lead,owner@example.org,2026-02-02T03:04:05.000Z,UA

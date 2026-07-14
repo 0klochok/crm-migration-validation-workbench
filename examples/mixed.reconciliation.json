@@ -1,0 +1,78 @@
+{
+  "manifest_schema_version": "1.0.0",
+  "mapping_profile_id": "legacy-contacts-to-northstar-v1",
+  "mapping_profile_version": "1.0.0",
+  "source_schema_id": "legacy-contacts-v1",
+  "target_schema_id": "northstar-contacts-import-v1",
+  "transformation_rule_version": "1.0.0",
+  "source_filename_safe": "mixed.csv",
+  "source_file_sha256": "ac521e8221e895763bb261ac4bd28fb47db21e45607c953f4a7a077c16a3c87a",
+  "parsed_logical_records": 4,
+  "ignored_blank_records": 0,
+  "ignored_source_headers": [
+    "Formula Note"
+  ],
+  "source_rows": 4,
+  "accepted_rows": 1,
+  "rejected_rows": 3,
+  "duplicate_groups": 1,
+  "output_filenames": {
+    "northstar_import_csv": "mixed.northstar-import.csv",
+    "exceptions_safe_csv": "mixed.exceptions-safe.csv",
+    "reconciliation_json": "mixed.reconciliation.json"
+  },
+  "generated_at": "2026-07-13T20:31:27.411Z",
+  "row_outcomes": [
+    {
+      "source_record_number": 1,
+      "source_row_sha256": "e826df68e56551ece6c11dc1345d570634b316c1f0337a5a2f633d88b68dd373",
+      "status": "accepted",
+      "target_output_row": 1,
+      "exception_output_row": null,
+      "error_codes": [],
+      "duplicate_group_ids": []
+    },
+    {
+      "source_record_number": 2,
+      "source_row_sha256": "3b5f26d309b016398a396532af4c9ffe52905ea09a07707dbe42c2a3b504fbef",
+      "status": "rejected",
+      "target_output_row": null,
+      "exception_output_row": 1,
+      "error_codes": [
+        "DUPLICATE_EXTERNAL_ID"
+      ],
+      "duplicate_group_ids": [
+        "DG-001"
+      ]
+    },
+    {
+      "source_record_number": 3,
+      "source_row_sha256": "15ad556d196883af2581ef0c6e53c6265537347c9e121fe257a869948ef839b5",
+      "status": "rejected",
+      "target_output_row": null,
+      "exception_output_row": 2,
+      "error_codes": [
+        "DUPLICATE_EXTERNAL_ID"
+      ],
+      "duplicate_group_ids": [
+        "DG-001"
+      ]
+    },
+    {
+      "source_record_number": 4,
+      "source_row_sha256": "a6a7f065bdf10b79ce5faa491a0d09cafebbc09f6c076cb0e4a12b5b70e1c86c",
+      "status": "rejected",
+      "target_output_row": null,
+      "exception_output_row": 3,
+      "error_codes": [
+        "REQUIRED_FIRST_NAME",
+        "FORMAT_EMAIL",
+        "FORMAT_PHONE",
+        "ENUM_LIFECYCLE_STAGE",
+        "FORMAT_CREATED_AT",
+        "FORMAT_COUNTRY_CODE"
+      ],
+      "duplicate_group_ids": []
+    }
+  ]
+}

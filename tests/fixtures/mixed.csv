@@ -1,0 +1,5 @@
+Contact ID,First Name,Last Name,Email Address,Phone Number,Company,Job Title,Stage,Owner Email,Created At,Country,Formula Note
+SYN-MIX-001,Mira,Synthetic,mira@example.com,+12025550102,Example Labs,Operator,lead,owner@example.org,2026-02-02T03:04:05Z,UA,=inspection
+SYN-DUP,Milo,Fixture,duplicate@example.net,+12025550103,Example Works,Analyst,mql,owner@example.org,2026-02-03T03:04:05Z,GB,+review
+SYN-DUP,Nova,Fixture,nova@example.net,+12025550104,Example Works,Analyst,client,owner@example.org,2026-02-04T03:04:05Z,DE,-review
+SYN-MIX-004,,Synthetic,bad-email,12025550105,@Formula Co,-Role,prospect,owner@example.org,2026-02-30T03:04:05Z,FR,@review
